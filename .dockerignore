@@ -1,0 +1,10 @@
+node_modules
+dist
+coverage
+.git
+.github
+public/pdfjs-standard-fonts
+public/licenses
+.env
+.env.*
+*.log
